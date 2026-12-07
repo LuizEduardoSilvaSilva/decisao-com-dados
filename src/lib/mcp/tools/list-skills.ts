@@ -5,9 +5,9 @@ const CATEGORIES = ["visualizacao", "modelagem", "governanca", "automacao"] as c
 
 const SKILLS: Record<(typeof CATEGORIES)[number], string[]> = {
   visualizacao: ["Power BI", "DAX", "Excel avançado", "Storytelling com dados"],
-  modelagem: ["SQL", "Modelagem dimensional (Star Schema)", "ETL", "Power Query (M)"],
+  modelagem: ["Modelagem dimensional (Star Schema)", "ETL", "Power Query (M)", "SQL (em estudo)"],
   governanca: ["RLS", "Documentação técnica", "Versionamento", "Boas práticas de dados"],
-  automacao: ["Power Automate", "Scripts SQL", "Refresh agendado", "Alertas"],
+  automacao: ["Power Automate", "Macros VBA", "Refresh agendado", "Alertas"],
 };
 
 export default defineTool({

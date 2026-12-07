@@ -38,7 +38,7 @@ function WhatsAppIcon(props: React.SVGProps<SVGSVGElement>) {
 const SITE_URL = "https://decisaocomdados.com.br";
 const PAGE_TITLE = "Luiz Eduardo Silva e Silva — Analista de Dados & BI";
 const PAGE_DESCRIPTION =
-  "Portfólio profissional de Luiz Eduardo Silva e Silva — Analista de Dados & BI. Power BI, SQL, governança e dashboards executivos.";
+  "Portfólio profissional de Luiz Eduardo Silva e Silva — Analista de Dados & BI. Power BI, automação, governança e dashboards executivos.";
 const OG_IMAGE =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/dad00b1f-91d4-47e6-a517-80107bc8c49b";
 
