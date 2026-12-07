@@ -65,10 +65,10 @@ Consolidação de KPIs de vendas, captação, recebíveis, inadimplência e camp
 **Cliente:** Nielsen Brasil  
 Dashboards de monitoramento e KPIs de qualidade de auditoria em campo (PR/SC), com automação via macros para garantir integridade em escala regional.
 
-| Métrica | Valor |
+| Escopo | Valor |
 |---|---|
-| Taxa de conformidade | **+22%** |
-| Erros de campo | **−35%** |
+| Foco | **Qualidade de auditoria em campo** |
+| Automação | **Macros VBA** |
 | Cobertura | **2 estados** |
 
 `Excel Avançado` · `VBA` · `KPIs` · `Governança`  

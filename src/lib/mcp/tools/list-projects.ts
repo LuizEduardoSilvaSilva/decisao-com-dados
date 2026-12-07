@@ -15,7 +15,7 @@ const PROJECTS = [
     client: "Nielsen",
     title: "Field Quality Analytics",
     stack: ["Excel Avançado", "VBA", "KPIs"],
-    impact: "+22% na taxa de conformidade, -35% de erros de campo (PR/SC)",
+    impact: "Monitoramento da qualidade de auditoria em campo em PR/SC, com automação em VBA",
     github: "https://github.com/LuizEduardoSilvaSilva",
   },
   {
