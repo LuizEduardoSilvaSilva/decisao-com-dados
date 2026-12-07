@@ -1,12 +1,12 @@
 <div align="center">
 
 # Luiz Eduardo Silva e Silva
-### Analista de Dados & BI · Power BI · SQL · Governança
+### Analista de Dados & BI · Power BI · Automação · Governança
 
 `Transformo dados dispersos em decisão executiva — semana após semana.`
 
 [![Power BI](https://img.shields.io/badge/Power_BI-Avançado-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#)
-[![SQL](https://img.shields.io/badge/SQL-Modelagem_&_ETL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](#)
+[![SQL](https://img.shields.io/badge/SQL-Em_estudo-6B7280?style=for-the-badge&logo=postgresql&logoColor=white)](#)
 [![DAX](https://img.shields.io/badge/DAX-Intermediário-FFCA28?style=for-the-badge)](#)
 [![Excel](https://img.shields.io/badge/Excel-VBA_&_Macros-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](#)
 [![Python](https://img.shields.io/badge/Python-Básico-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
@@ -18,10 +18,10 @@
 
 ## 👋 Sobre
 
-Analista de Dados & BI com **10 anos** aplicando dados em ambientes orientados a negócio. Construo dashboards, KPIs e processos de governança que reduzem ruído e aceleram decisões para CEOs, sócios e times multidisciplinares.
+Analista de Dados & BI com **mais de uma década de experiência profissional**, aplicando dados em ambientes orientados a negócio. Construo dashboards, KPIs e processos de governança que reduzem ruído e aceleram decisões para CEOs, sócios e times multidisciplinares.
 
 - 🎯 Foco em **decisão executiva** — não em vaidade visual
-- 🧩 Modelagem dimensional, DAX, SQL e automação de ponta a ponta
+- 🧩 Modelagem dimensional, DAX, Power Query e automação de ponta a ponta
 - 🔒 Documentação pública, dados privados (ver método abaixo)
 
 ---
@@ -36,7 +36,7 @@ O que você encontra em cada repositório:
 |---|---|
 | README com contexto de negócio | Dados reais de clientes |
 | Modelagem dimensional & ERDs | Nomes, CPFs, contratos |
-| Queries SQL e medidas DAX comentadas | Bases originais |
+| Medidas DAX e etapas de Power Query comentadas | Bases originais |
 | Wireframes e prints anonimizados | Valores financeiros reais |
 | Estrutura de KPIs e regras de negócio | Identificadores internos |
 
@@ -56,7 +56,7 @@ Consolidação de KPIs de vendas, captação, recebíveis, inadimplência e camp
 | Slides executivos (eram 7 páginas) | **83** |
 | Cadência | **Semanal** |
 
-`Power BI` · `DAX` · `Power Query` · `SQL` · `VBA`  
+`Power BI` · `DAX` · `Power Query` · `VBA`  
 📖 *Repositório documentado*
 
 ---
@@ -208,7 +208,7 @@ Suite de **6 páginas em Power BI** para acompanhamento de inadimplência, contr
 | Categoria | Ferramentas |
 |---|---|
 | 📊 **Visualização & BI** | Power BI (Avançado), Dashboards Executivos, DAX, Excel Avançado, Google Sheets |
-| 🗄️ **Dados & Modelagem** | SQL, Power Query, ETL, Modelagem Dimensional, KPIs & Métricas |
+| 🗄️ **Dados & Modelagem** | Power Query, ETL, Modelagem Dimensional, KPIs & Métricas, SQL (em estudo) |
 | 🛡️ **Governança & Qualidade** | Qualidade de Dados, Documentação de Processos, Regras de Negócio |
 | ⚙️ **Automação & Linguagens** | VBA / Macros, Python (Básico), DAX Intermediário, Power Automate |
 | 🧰 **Ferramentas** | Microsoft 365, CVCRM, ASC, TimeShare Explorer |

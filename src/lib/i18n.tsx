@@ -58,7 +58,7 @@ export const dict = {
         },
         {
           title: "Dados & Modelagem",
-          items: ["SQL", "Power Query", "ETL", "Modelagem Dimensional", "KPIs & Métricas"],
+          items: ["Power Query", "ETL", "Modelagem Dimensional", "KPIs & Métricas", "SQL (em estudo)"],
         },
         {
           title: "Governança & Qualidade",
@@ -305,7 +305,7 @@ export const dict = {
         },
         {
           title: "Data & Modeling",
-          items: ["SQL", "Power Query", "ETL", "Dimensional Modeling", "KPIs & Metrics"],
+          items: ["Power Query", "ETL", "Dimensional Modeling", "KPIs & Metrics", "SQL (studying)"],
         },
         {
           title: "Governance & Quality",

@@ -14,7 +14,7 @@ export default defineTool({
       title: "Analista de Dados & BI",
       location: "Curitiba, PR — Brasil",
       summary:
-        "Analista de Dados & BI. Mais de uma década de experiência profissional, com foco dedicado em BI — Power BI, SQL, DAX, modelagem dimensional e governança.",
+        "Analista de Dados & BI. Mais de uma década de experiência profissional, com foco dedicado em BI — Power BI, DAX, Power Query, modelagem dimensional e governança.",
       links: {
         portfolio: "https://decisaocomdados.com.br",
         linkedin: "https://www.linkedin.com/in/luizsilvaesilva/",
