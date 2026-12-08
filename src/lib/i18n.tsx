@@ -177,9 +177,9 @@ export const dict = {
       heading: "Mais de uma década de trajetória, com foco crescente em dados e BI.",
       roles: [
         {
-          role: "Analista de Dados — Gestão Operacional",
+          role: "Analista de Dados",
           org: "NRM Gestão em Carteira LTDA",
-          when: "Set/2025 — Set/2026 · Curitiba/PR · Híbrido (PJ)",
+          when: "Set/2025 — Set/2026 · Curitiba/PR · Remoto (PJ)",
         },
         {
           role: "Sócio",
@@ -189,18 +189,18 @@ export const dict = {
         {
           role: "Field Quality Specialist (FQS)",
           org: "Nielsen Brasil",
-          when: "Jul/2015 — Mai/2018 · Curitiba/PR",
+          when: "Set/2017 — Jun/2018 · Curitiba/PR",
         },
         {
           role: "Auxiliar Administrativo",
           org: "Nielsen Brasil",
-          when: "Mar/2013 — Jul/2015 · Curitiba/PR",
+          when: "Abr/2013 — Set/2017 · Curitiba/PR",
         },
       ],
       certs: [
         "Curso de Analista de BI — DNC Group · 2025",
         "Especialista em Power BI — Empowerdata · 2025",
-        "Bacharel · Ciências Sociais — UFPR",
+        "Bacharelado e Licenciatura · Ciências Sociais — UFPR",
       ],
     },
     contact: {
@@ -419,9 +419,9 @@ export const dict = {
       heading: "Over a decade of experience, with a growing focus on data and BI.",
       roles: [
         {
-          role: "Data Analyst — Operations Management",
+          role: "Data Analyst",
           org: "NRM Gestão em Carteira LTDA",
-          when: "Sep 2025 — Sep 2026 · Curitiba, Brazil · Hybrid (contractor)",
+          when: "Sep 2025 — Sep 2026 · Curitiba, Brazil · Remote (contractor)",
         },
         {
           role: "Partner",
@@ -431,18 +431,18 @@ export const dict = {
         {
           role: "Field Quality Specialist (FQS)",
           org: "Nielsen Brasil",
-          when: "Jul 2015 — May 2018 · Curitiba, Brazil",
+          when: "Sep 2017 — Jun 2018 · Curitiba, Brazil",
         },
         {
           role: "Administrative Assistant",
           org: "Nielsen Brasil",
-          when: "Mar 2013 — Jul 2015 · Curitiba, Brazil",
+          when: "Apr 2013 — Sep 2017 · Curitiba, Brazil",
         },
       ],
       certs: [
         "BI Analyst Program — DNC Group · 2025",
         "Power BI Specialist — Empowerdata · 2025",
-        "BA · Social Sciences — UFPR",
+        "BA and Teaching Degree · Social Sciences — UFPR",
       ],
     },
     contact: {
