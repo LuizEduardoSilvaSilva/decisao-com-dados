@@ -23,7 +23,7 @@ const PROJECTS = [
     client: "Conserta Smart",
     title: "Painel Financeiro & Operacional",
     stack: ["Excel", "VBA", "Macros"],
-    impact: "+20% de rentabilidade, -20% de retrabalho",
+    impact: "Controles de rentabilidade e retrabalho acompanhados ao longo de um ano de operação",
     github: "https://github.com/LuizEduardoSilvaSilva",
   },
   {
