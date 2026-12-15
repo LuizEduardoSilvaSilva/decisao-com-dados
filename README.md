@@ -77,13 +77,13 @@ Dashboards de monitoramento e KPIs de qualidade de auditoria em campo (PR/SC), c
 ---
 
 ### `03` — Painel Financeiro & Operacional · Conserta Smart
-**Cliente:** Conserta Smart — Quatro Barras  
+**Empresa própria:** Conserta Smart — Quatro Barras  
 Dashboards de KPIs financeiros e operacionais com automações em Excel/VBA para gestão proprietária, focando rentabilidade e retrabalho.
 
-| Métrica | Valor |
+| Escopo | Valor |
 |---|---|
-| Rentabilidade | **+20%** |
-| Retrabalho | **−20%** |
+| Foco | **Rentabilidade e retrabalho** |
+| Automação | **Macros VBA** |
 | Ciclo | **1 ano completo** |
 
 `Excel` · `VBA` · `Macros` · `Relatórios`  
